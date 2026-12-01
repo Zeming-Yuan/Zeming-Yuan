@@ -45,6 +45,8 @@ AI 应用工程师，习惯以**单人端到端**的方式推动产品从 0 到�
 
 ### 开源贡献
 
+- **[EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS)**（[#658](https://github.com/EverMind-AI/EverOS/pull/658)，已合并） — 修复会话删除时的原始输入残留问题，先清理输入日志，再删除记忆，并补充进程崩溃、会话忙碌和请求取消场景的回归测试。
+
 - **[wandb/rai-toolkit](https://github.com/wandb/rai-toolkit)**（[#37](https://github.com/wandb/rai-toolkit/pull/37) · [#58](https://github.com/wandb/rai-toolkit/pull/58)）：贡献 RAG 检索相关性与 Context Precision / Recall 评分器，包含单元测试与使用文档。
 
 ---
