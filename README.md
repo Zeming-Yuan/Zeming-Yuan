@@ -4,7 +4,7 @@ I'm a Python & AI systems engineer focused on **agent execution runtimes**, **OS
 
 ### Open Source
 
-- **[EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS)** — [#658](https://github.com/EverMind-AI/EverOS/pull/658) (merged): fixed raw input logs leaking after session deletion, with regression tests covering crashes, busy sessions, and cancellations.
+- **[EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS)** — [#658](https://github.com/EverMind-AI/EverOS/pull/658): fixed raw input logs leaking after session deletion, with regression tests covering crashes, busy sessions, and cancellations.
 - **[wandb/rai-toolkit](https://github.com/wandb/rai-toolkit)** — [#37](https://github.com/wandb/rai-toolkit/pull/37), [#58](https://github.com/wandb/rai-toolkit/pull/58) (merged): added RAG retrieval relevance and Context Precision / Recall evaluators with unit tests and docs.
 - **[ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)** — [#346](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/346) (merged): stabilized L-shape bounding-box least-squares fitting on unseen sides with weak geometric priors, bounded solver fallback, and numerical regression tests.
 
